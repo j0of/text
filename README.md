@@ -13,11 +13,13 @@ When in homescreen:
 - PRESS BLUE create new alarm
 - PRESS RED to view existing alarm
 - (if alarm active) PRESS KNOB to silence alarm
+
 When creating new alarm:
 - SCROLL KNOB to increase/decrease value of minute/hour/weekends
 - PRESS KNOB to confirm value / edit next value
 - PRESS BLUE to confirm create new alarm
 - PRESS RED to cancel/return to home
+
 When viewing existing alarms:
 - SCROLL KNOB to select next/previous alarm
 - PRESS KNOB to delete selected alarm
